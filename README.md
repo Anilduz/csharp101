@@ -5,6 +5,8 @@
 
 Exercises from my first months with C#, written while following the [Patika.dev](https://www.patika.dev) C# path. Each folder is a small console app. Code comments are in Turkish. Everything has been moved to .NET 10 and builds as one solution.
 
+🇹🇷 [Türkçe açıklama](#türkçe)
+
 ```bash
 dotnet build
 dotnet run --project basics/06-loops
@@ -87,3 +89,23 @@ Sorting and tree notes: [insertion sort](algorithms/notes/insertion-sort.md), [m
 
 - [dotnetcore](https://github.com/Anilduz/dotnetcore): Web API learning path
 - [TurkishI.Analyzers](https://github.com/Anilduz/TurkishI.Analyzers), [OutboxKit](https://github.com/Anilduz/OutboxKit), [EdgeGate](https://github.com/Anilduz/EdgeGate)
+
+## Türkçe
+
+Bu repo, C# ile geçirdiğim ilk aylardaki alıştırmaları topluyor. [Patika.dev](https://www.patika.dev) C# patikasını takip ederken yazdım. Her klasör küçük bir konsol uygulaması, kod yorumları Türkçe. Hepsi .NET 10'a taşındı ve tek bir solution olarak derleniyor.
+
+### İçerik
+
+- **Temeller (`basics/`)**: Değişkenler, operatörler, tip dönüşümleri, koşullar, döngüler, diziler, metotlar (`ref`/`out`, overloading, extension ve recursive metotlar), exception handling, DateTime/Math, string metotları, ArrayList, `List<T>`, `Dictionary`, struct ve enum.
+- **Nesne yönelimli programlama (`oop/`)**: Sınıflar ve erişim belirleyiciler, constructor'lar, static üyeler, kapsülleme, kalıtım, polymorphism ve `sealed`, abstract sınıflar, interface'ler.
+- **Alıştırmalar (`exercises/`)**: Konsol rehber uygulaması, yaş/alan/ortalama hesaplayıcılar, string ters çevirme, ardışık sessiz harf tespiti gibi küçük problemler.
+- **Algoritma ödevleri (`algorithms/`)**: Yedi ödev ve insertion sort, merge sort, binary search tree notları.
+
+### Çalıştırma
+
+```bash
+dotnet build
+dotnet run --project basics/06-loops
+```
+
+Sonraki çalışmalar için [dotnetcore](https://github.com/Anilduz/dotnetcore) (Web API öğrenme yolu) ile [TurkishI.Analyzers](https://github.com/Anilduz/TurkishI.Analyzers), [OutboxKit](https://github.com/Anilduz/OutboxKit) ve [EdgeGate](https://github.com/Anilduz/EdgeGate) repolarına bakabilirsiniz.
