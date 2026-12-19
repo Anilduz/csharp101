@@ -1,0 +1,125 @@
+<Solution>
+  <Folder Name="/algorithms/">
+    <Project Path="algorithms/homework-1/homework-1.csproj" />
+    <Project Path="algorithms/homework-2/homework-2.csproj" />
+    <Project Path="algorithms/homework-3/homework-3.csproj" />
+    <Project Path="algorithms/homework-4/homework-4.csproj" />
+    <Project Path="algorithms/homework-5/homework-5.csproj" />
+    <Project Path="algorithms/homework-6/homework-6.csproj" />
+    <Project Path="algorithms/homework-7/homework-7.csproj" />
+  </Folder>
+  <Folder Name="/basics/" />
+  <Folder Name="/basics/00-hello-world/">
+    <Project Path="basics/00-hello-world/hello-world.csproj" />
+  </Folder>
+  <Folder Name="/basics/01-variables/">
+    <Project Path="basics/01-variables/variables.csproj" />
+  </Folder>
+  <Folder Name="/basics/02-operators/">
+    <Project Path="basics/02-operators/operators.csproj" />
+  </Folder>
+  <Folder Name="/basics/03-type-conversion/">
+    <Project Path="basics/03-type-conversion/type-conversion.csproj" />
+  </Folder>
+  <Folder Name="/basics/04-if-else/">
+    <Project Path="basics/04-if-else/if-else.csproj" />
+  </Folder>
+  <Folder Name="/basics/05-switch-case/">
+    <Project Path="basics/05-switch-case/switch-case.csproj" />
+  </Folder>
+  <Folder Name="/basics/06-loops/">
+    <Project Path="basics/06-loops/loops.csproj" />
+  </Folder>
+  <Folder Name="/basics/07-loops-2/">
+    <Project Path="basics/07-loops-2/loops-2.csproj" />
+  </Folder>
+  <Folder Name="/basics/08-arrays/">
+    <Project Path="basics/08-arrays/arrays.csproj" />
+  </Folder>
+  <Folder Name="/basics/09-arrays-2/">
+    <Project Path="basics/09-arrays-2/arrays-2.csproj" />
+  </Folder>
+  <Folder Name="/basics/10-methods/">
+    <Project Path="basics/10-methods/methods.csproj" />
+  </Folder>
+  <Folder Name="/basics/11-method-overloading/">
+    <Project Path="basics/11-method-overloading/method-overloading.csproj" />
+  </Folder>
+  <Folder Name="/basics/12-extension-and-recursive-methods/">
+    <Project Path="basics/12-extension-and-recursive-methods/extension-and-recursive-methods.csproj" />
+  </Folder>
+  <Folder Name="/basics/13-exception-handling/">
+    <Project Path="basics/13-exception-handling/exception-handling.csproj" />
+  </Folder>
+  <Folder Name="/basics/14-datetime-and-math/">
+    <Project Path="basics/14-datetime-and-math/datetime-and-math.csproj" />
+  </Folder>
+  <Folder Name="/basics/15-console-programming/">
+    <Project Path="basics/15-console-programming/console-programming.csproj" />
+  </Folder>
+  <Folder Name="/basics/16-string-methods/">
+    <Project Path="basics/16-string-methods/string-methods.csproj" />
+  </Folder>
+  <Folder Name="/basics/17-arraylist/">
+    <Project Path="basics/17-arraylist/arraylist.csproj" />
+  </Folder>
+  <Folder Name="/basics/18-generic-list/">
+    <Project Path="basics/18-generic-list/generic-list.csproj" />
+  </Folder>
+  <Folder Name="/basics/19-dictionary/">
+    <Project Path="basics/19-dictionary/dictionary.csproj" />
+  </Folder>
+  <Folder Name="/basics/20-struct/">
+    <Project Path="basics/20-struct/struct.csproj" />
+  </Folder>
+  <Folder Name="/basics/21-enum/">
+    <Project Path="basics/21-enum/enum.csproj" />
+  </Folder>
+  <Folder Name="/exercises/">
+    <Project Path="exercises/absolute-square/absolute-square.csproj" />
+    <Project Path="exercises/age-calculator/age-calculator.csproj" />
+    <Project Path="exercises/area-calculator/area-calculator.csproj" />
+    <Project Path="exercises/average-calculator/average-calculator.csproj" />
+    <Project Path="exercises/consecutive-consonants/consecutive-consonants.csproj" />
+    <Project Path="exercises/customer-account-calculator/customer-account-calculator.csproj" />
+    <Project Path="exercises/draw-circle/draw-circle.csproj" />
+    <Project Path="exercises/phone-book/phone-book.csproj" />
+    <Project Path="exercises/reverse-characters/reverse-characters.csproj" />
+    <Project Path="exercises/reverse-words/reverse-words.csproj" />
+    <Project Path="exercises/unique-random-array/unique-random-array.csproj" />
+  </Folder>
+  <Folder Name="/oop/" />
+  <Folder Name="/oop/01-classes/">
+    <Project Path="oop/01-classes/classes.csproj" />
+  </Folder>
+  <Folder Name="/oop/02-classes-2/">
+    <Project Path="oop/02-classes-2/classes-2.csproj" />
+  </Folder>
+  <Folder Name="/oop/03-constructors/">
+    <Project Path="oop/03-constructors/constructors.csproj" />
+  </Folder>
+  <Folder Name="/oop/04-constructors-2/">
+    <Project Path="oop/04-constructors-2/constructors-2.csproj" />
+  </Folder>
+  <Folder Name="/oop/05-static-members/">
+    <Project Path="oop/05-static-members/static-members.csproj" />
+  </Folder>
+  <Folder Name="/oop/06-encapsulation/">
+    <Project Path="oop/06-encapsulation/encapsulation.csproj" />
+  </Folder>
+  <Folder Name="/oop/07-inheritance/">
+    <Project Path="oop/07-inheritance/inheritance.csproj" />
+  </Folder>
+  <Folder Name="/oop/08-polymorphism-and-sealed/">
+    <Project Path="oop/08-polymorphism-and-sealed/polymorphism-and-sealed.csproj" />
+  </Folder>
+  <Folder Name="/oop/09-abstract-classes/">
+    <Project Path="oop/09-abstract-classes/abstract-classes.csproj" />
+  </Folder>
+  <Folder Name="/oop/10-interfaces/">
+    <Project Path="oop/10-interfaces/interfaces.csproj" />
+  </Folder>
+  <Folder Name="/oop/11-interfaces-2/">
+    <Project Path="oop/11-interfaces-2/interfaces-2.csproj" />
+  </Folder>
+</Solution>
